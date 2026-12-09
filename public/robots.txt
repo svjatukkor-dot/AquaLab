@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://aqualab-prykarpattia.vercel.app/sitemap.xml
